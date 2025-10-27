@@ -18,7 +18,7 @@ These instructions are only for linux:
 
 * To run default settings:
 
-`bash runEPDebug.bat`
+`bash runEPDebug.sh`
 
 
 

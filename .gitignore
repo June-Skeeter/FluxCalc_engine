@@ -1,2 +1,4 @@
 *custom/binOut
 *.venv
+*tmp
+test.ipynb
